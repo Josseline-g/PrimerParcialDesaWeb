@@ -1,0 +1,28 @@
+*{
+    box-sizing: border-box;
+    margin: 2px;
+    padding: 2px;
+    background-color: #bebbe1;
+}
+
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 14px;
+    margin: 2px;
+    padding: 2px;
+    color: #020112
+}
+
+.Menu{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    color: #1f10c9;
+}
+
+.Link:hover{
+    padding: 2px;
+    margin: 2px;
+    font-size: 20px;
+    color: #1f10c9;   
+}

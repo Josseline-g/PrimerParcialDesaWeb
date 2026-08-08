@@ -1,0 +1,27 @@
+*{
+     box-sizing: border-box;
+    margin: 2px;
+    padding: 2px;
+    background-color: #e9e8ef;
+}
+
+table {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    font-family: sans-serif;
+}
+.Encabezado{
+    background: rgb(125, 133, 141);
+    font-size: 25px;
+}
+th,tr{
+    padding: 5px 5px;
+}
+
+tr:hover{
+    padding: 2px;
+    margin: 2px;
+    font-size: 20px;
+    color: #10c96d; 
+}
